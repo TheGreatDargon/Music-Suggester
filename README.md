@@ -1,4 +1,4 @@
-# software_engineering_project
+# Music Suggester
 
 A Flask-based web application for suggesting songs based on similarity. Using a MySQL database custom JavaScript, CSS, and Python. It allows users to upload their song to the application and get songs from our database that are similar. Users can also sign-in and create a playlist of songs from the suggested songs they have been given.
 
