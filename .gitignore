@@ -20,3 +20,6 @@ build/
 
 .vscode
 venv
+*.mp3
+
+*.mp3
